@@ -56,6 +56,6 @@ I document my product development, technical architecture choices, and operation
 ---
 
 <p align="center">
-  <i>"Identify a problem in the world, and get its solution into reality with code."</i>
+  <i>"Identify a problems , and get its solution into reality with code && AI ."</i>
 </p>
 
