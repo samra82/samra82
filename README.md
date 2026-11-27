@@ -2,7 +2,7 @@
 
 > *"I believe engineering is one of the most creative disciplines in the world. Where others see rigid logic, I see the bridge between fantasy and reality—a craft that lets you take an abstract idea, find a real-world problem, and build a solution out of thin air."*
 
-I am a self-taught AI web engineer based in Karachi, Pakistan, building software in public and exploring the boundary where human-centric UI meets autonomous backend logic.
+I am an AI web engineer based in Karachi, Pakistan, building software in public and exploring the boundary where human-centric UI meets autonomous backend logic.
 
 ---
 
