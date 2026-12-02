@@ -18,34 +18,6 @@ I am an AI web engineer based in Karachi, Pakistan, building software in public 
 
 ---
 
-### 🔨 Featured Projects
-
-#### 🎨 [Frame2Code](https://github.com/samra82/Frame2Code) · [Kaggle Writeup](https://www.kaggle.com/competitions/gemini-3/writeups/Frame2Code-writeup)
-* **The Problem:** Translating hand-drawn UI wireframes into functional frontend components manually creates friction during rapid prototyping.
-* **The Solution:** A multimodal AI tool built for the Google DeepMind hackathon on Kaggle that turns paper sketches and hand-drawn layout diagrams directly into clean, animated Next.js code.
-* **Stack:** Next.js, Tailwind CSS, Python, Gemini Multimodal APIs
-
----
-
-### 🛠️ Architecture & Tech Stack
-
-My core day-to-day workflow centers around building responsive, highly animated frontends in **Next.js** and pairing them with high-performance **Python + FastAPI** backends.
-
-<p align="center">
-  <img width="288" height="294" alt="frame chart" src="https://github.com/user-attachments/assets/ececd352-acf5-408d-9e8f-453a1d3188ec" />
-</p>
-
----
-| Domain | Technologies |
-| :--- | :--- |
-| **Languages** | Python, TypeScript, JavaScript, C, C++, HTML, CSS |
-| **Frontend & UI** | Next.js, React, Tailwind CSS, Framer Motion, shadcn/ui, Vite |
-| **Backend & APIs** | FastAPI, Node.js, Express, REST APIs, Postman |
-| **Databases & CMS** | MongoDB, Sanity |
-| **Design & Tooling** | Figma, Git, Linux / WSL |
-
----
-
 ### 🌐 Connect & Build In Public
 
 I document my product development, technical architecture choices, and operational challenges publicly as I build.
